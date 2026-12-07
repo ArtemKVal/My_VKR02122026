@@ -13,6 +13,5 @@
 ```bash
 streamlit run app.py
 ```
-=======
 # My_VKR02122026
 VKR

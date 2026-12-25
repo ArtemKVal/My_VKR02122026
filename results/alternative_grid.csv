@@ -1,0 +1,13 @@
+Цель,Модель,Параметры,N fit
+"Модуль упругости при растяжении, ГПа",Ridge,{'pipeline__ridge__alpha': 100},671
+"Модуль упругости при растяжении, ГПа",Random Forest,"{'pipeline__randomforestregressor__max_depth': 3, 'pipeline__randomforestregressor__min_samples_leaf': 5, 'pipeline__randomforestregressor__n_estimators': 100}",671
+"Модуль упругости при растяжении, ГПа",Gradient Boosting,"{'pipeline__gradientboostingregressor__learning_rate': 0.03, 'pipeline__gradientboostingregressor__max_depth': 2, 'pipeline__gradientboostingregressor__n_estimators': 30}",671
+"Модуль упругости при растяжении, ГПа",ElasticNet,"{'pipeline__elasticnet__alpha': 1, 'pipeline__elasticnet__l1_ratio': 0.25}",671
+"Модуль упругости при растяжении, ГПа",KNN,"{'pipeline__kneighborsregressor__n_neighbors': 80, 'pipeline__kneighborsregressor__weights': 'uniform'}",671
+"Модуль упругости при растяжении, ГПа",SVR,"{'pipeline__svr__C': 0.1, 'pipeline__svr__gamma': 'scale'}",671
+"Прочность при растяжении, МПа",Ridge,{'pipeline__ridge__alpha': 1000},671
+"Прочность при растяжении, МПа",Random Forest,"{'pipeline__randomforestregressor__max_depth': 6, 'pipeline__randomforestregressor__min_samples_leaf': 5, 'pipeline__randomforestregressor__n_estimators': 100}",671
+"Прочность при растяжении, МПа",Gradient Boosting,"{'pipeline__gradientboostingregressor__learning_rate': 0.03, 'pipeline__gradientboostingregressor__max_depth': 2, 'pipeline__gradientboostingregressor__n_estimators': 30}",671
+"Прочность при растяжении, МПа",ElasticNet,"{'pipeline__elasticnet__alpha': 10, 'pipeline__elasticnet__l1_ratio': 0.25}",671
+"Прочность при растяжении, МПа",KNN,"{'pipeline__kneighborsregressor__n_neighbors': 80, 'pipeline__kneighborsregressor__weights': 'distance'}",671
+"Прочность при растяжении, МПа",SVR,"{'pipeline__svr__C': 1, 'pipeline__svr__gamma': 'scale'}",671
